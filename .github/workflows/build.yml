@@ -24,7 +24,7 @@ jobs:
         run: nuget restore "xeno rat server\xeno rat server.sln"
 
       - name: Build solution
-        run: msbuild "xeno rat server\xeno rat server.sln" /p:Configuration=Release /p:Platform=x64 /p:AllowUnsafeBlocks=true /p:DebugType=None /p:DebugSymbols=false /p:OutputPath="$env:USERPROFILE\Downloads\XenoRAT-v1.8.7"
+        run: msbuild "xeno rat server\xeno rat server.sln" /p:Configuration=Release /p:Platform="Any CPU" /p:AllowUnsafeBlocks=true /p:DebugType=None /p:DebugSymbols=false /p:OutputPath="$env:USERPROFILE\Downloads\XenoRAT-v1.8.7"
 
       - name: Organize build artifacts
         shell: powershell
