@@ -44,7 +44,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release delete 1.8.7 --yes || (
+          gh release delete 1.8.7 --yes --cleanup-tag || (
             echo "No release found for tag 1.8.7"
             exit /b 0
           )
